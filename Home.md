@@ -100,6 +100,12 @@ sudo apt-get update
 sudo apt-get install docker-compose-plugin
 ```
 
+Puis ajouter son utilisateur au Docker group
+```sh
+sudo usermod -aG docker $USER
+newgrp docker
+```
+
 ## VIP-CLI
 Source : [Install VIP-CLI](https://docs.wpvip.com/vip-cli/installing-vip-cli/)
 
@@ -149,8 +155,14 @@ gh repo clone wpcomvip/be-api-omnes-education
 ```
 
 ## Installer les dépendances
+* Dans /be-api-omnes-education
 ```sh
 yarn install
 composer install
 ```
-
+* Dans /be-api-omnes-education/themes/omnes-generic
+```sh
+yarn install
+yarn add react react-dom
+yarn build
+```
