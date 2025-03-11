@@ -181,7 +181,7 @@ Avec les réponses suivantes :
 ✔ PHP version to use · 8.2 (à vérifier sur le serveur)
 ✔ WordPress - Which version would you like · 6.6 (à verifier sur le serveur)
 ✔ How would you like to source application code · local
-✔       What is a path to your local application code? · /home/nomdutulisateur/be-api-omnes-education
+✔       What is a path to your local application code? · /home/nomdutilisateur/be-api-omnes-education
 ✔ Enable Elasticsearch (needed by Enterprise Search)? (y/N) · false
 ✔ Enable phpMyAdmin (y/N) · true
 ✔ Enable XDebug (y/N) · false
