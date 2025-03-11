@@ -69,7 +69,7 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
 Pour fonctionner, VIP-CLI a besoin de composants de Docker : Docker Engine et Docker Compose. Comme il n'est pas nécessaire d'installer Docker Desktop, il est possible d'installer uniquement ces 2 composants.
 
 ## Docker Engine
-Source : (Install Docker Engine on Ubuntu)[https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository]
+Source : [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 
 Ajouter le repository de Docker
 ```sh
@@ -87,14 +87,18 @@ echo \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
 ```
-Installer les packages de Docker
+Installer les packages de Docker :
 ```sh
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
 ## Docker Compose
+Source : [Install the Docker Compose plugin](https://docs.docker.com/compose/install/linux/#install-using-the-repository)
+
+Installer la dernière version de Docker Compose :
 ```sh
-Code
+sudo apt-get update
+sudo apt-get install docker-compose-plugin
 ```
 
 ## VIP-CLI
