@@ -131,7 +131,7 @@ gh auth login
 ```
 
 ## Gulp
-Description
+Gulp est un outil d'automatisation des tâches pour JavaScript (minification, compilation, etc.).
 ```sh
 sudo apt install gulp
 ```
@@ -139,6 +139,18 @@ sudo apt install gulp
 # Configuration de la stack
 
 ## Cloner les fichiers du serveur
+Se rendre dans le répertoire, ou l'on souhaite cloner le repository (ex : son dossier utilisateur)
+```sh
+cd ~
+```
+Puis cloner le repository dans ce dossier
 ```sh
 gh repo clone wpcomvip/be-api-omnes-education
 ```
+
+## Installer les dépendances
+```sh
+yarn install
+composer install
+```
+
