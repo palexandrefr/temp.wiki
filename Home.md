@@ -106,7 +106,11 @@ Source : [Install VIP-CLI](https://docs.wpvip.com/vip-cli/installing-vip-cli/)
 VIP-CLI est un outil en ligne de commande pour WordPress VIP, utilisé pour gérer des sites sur cette plateforme.
 
 ```sh
-Code
+npm install -g @automattic/vip
+```
+Puis s'authentifier au moyen d'un token :
+```sh
+vip
 ```
 
 ## GitHub CLI
