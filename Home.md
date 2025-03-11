@@ -253,7 +253,7 @@ Cliquer sur Base de données, l'intituler `wordpress`, laisser le réglage `utf8
 
 **Télécharger la base de données sql**
 
-***Mettre à jour la base de données avec les URLs de développement local***
+**Mettre à jour la base de données avec les URLs de développement local**
 
 Faire un search-and-replace directement dans Linux, où la base de données est intitulée localisée dans le même répertoire et intitulée `bdd.sql`.
 ```sh
@@ -283,4 +283,14 @@ sed -i -e 's/omneseducation.net/be-api-omnes-education.vipdev.lndo.site/g' \
 -e 's/www.inseeconline.com/inseeconline.be-api-omnes-education.vipdev.lndo.site/g' \
 -e 's/www.omnes-international.com/omnes-international.be-api-omnes-education.vipdev.lndo.site/g' \
 -e 's/www.ece.ci/ece-ci.be-api-omnes-education.vipdev.lndo.site/g' bdd.sql
+```
+
+**Vérifier que la base de données est valide avant importation**
+```sh
+vip import validate-sql bdd.sql
+```
+
+**Importer la base de données**
+```sh
+vip --slug=be-api-omnes-education dev-env import sql bdd.sql
 ```
