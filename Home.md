@@ -161,6 +161,7 @@ gh repo clone wpcomvip/be-api-omnes-education
 * Dans `/be-api-omnes-education`
 ```sh
 yarn install
+composer update
 composer install
 ```
 * Dans `/be-api-omnes-education/themes/omnes-generic`
