@@ -244,11 +244,43 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 ## Installation de la base de données
 
 **Supprimer la base de données existante**
+
 En se rendant à l'adresse donnée sur la ligne PHPMYADMIN URLS, cliquer sur Base de données, cocher les lignes `wordpress` et `wordpress_test` puis supprimer
 
 **Créer une nouvelle base de données vide**
+
 Cliquer sur Base de données, l'intituler `wordpress`, laisser le réglage `utf8mb4_0900_ai_ci` puis Créer.
 
 **Télécharger la base de données sql**
 
+***Mettre à jour la base de données avec les URLs de développement local***
 
+Faire un search-and-replace directement dans Linux, où la base de données est intitulée localisée dans le même répertoire et intitulée `bdd.sql`.
+```sh
+sed -i -e 's/omneseducation.net/be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.ece.fr/ece.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.monaco.edu/monaco.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.supdepub.com/supdepub.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.inseec.com/inseec.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.omneseducation.com/omneseducation.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.supcareer.com/supcareer.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.supdecreation.com/supdecreation.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.ebs-paris.fr/ebs-paris.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.esce.fr/esce.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.heip.fr/heip.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.ceds.fr/ceds.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.esce.fr/ecoles-esce.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.ece.fr/ecoles-ece.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.inseec.com/ecoles-inseec.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.heip.fr/ecoles-heip.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.ceds.fr/ecoles-ceds.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.supdepub.com/ecoles-supdepub.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.supdecreation.com/ecoles-supdecreation.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.supcareer.com/ecoles-supdecareer.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.monaco.edu/ecoles-monaco.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.omneseducation.com/ecoles-omneseducation.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/ecoles.creageneve.com/ecoles-creageneve.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.inseeconline.com/inseeconline.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.omnes-international.com/omnes-international.be-api-omnes-education.vipdev.lndo.site/g' \
+-e 's/www.ece.ci/ece-ci.be-api-omnes-education.vipdev.lndo.site/g' bdd.sql
+```
