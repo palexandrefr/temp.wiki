@@ -166,3 +166,27 @@ yarn install
 yarn add react react-dom
 yarn build
 ```
+
+## Créer un environnement de développement WP-VIP
+
+Créer le projet
+```sh
+vip dev-env create --slug=be-api-omnes-education
+```
+
+Avec les réponses suivantes :
+```sh
+✔ WordPress site title · y
+✔ Multisite · true
+✔ PHP version to use · 8.2 (à vérifier sur le serveur)
+✔ WordPress - Which version would you like · 6.6 (à verifier sur le serveur)
+✔ How would you like to source application code · local
+✔       What is a path to your local application code? · /home/nomdutulisateur/be-api-omnes-education
+✔ Enable Elasticsearch (needed by Enterprise Search)? (y/N) · false
+✔ Enable phpMyAdmin (y/N) · true
+✔ Enable XDebug (y/N) · false
+✔ Enable Mailpit (y/N) · true
+✔ Enable Photon (y/N) · true
+✔ Enable Cron (y/N) · false
+
+```
