@@ -164,6 +164,15 @@ composer install
 ```sh
 yarn install
 yarn add react react-dom
+```
+
+## Compiler les styles et les scripts
+* Dans `/be-api-omnes-education`
+```sh
+gulp sass-all
+```
+* Dans `/be-api-omnes-education/themes/omnes-generic`
+```sh
 yarn build
 ```
 
@@ -294,3 +303,5 @@ vip import validate-sql bdd.sql
 ```sh
 vip --slug=be-api-omnes-education dev-env import sql bdd.sql
 ```
+
+Vérifier que les différents sites s'affichent bien 
