@@ -120,6 +120,7 @@ vip
 ```
 
 ## GitHub CLI
+Source : [Installing gh on Linux and BSD](https://github.com/cli/cli/blob/trunk/docs/install_linux.md#installing-gh-on-linux-and-bsd)
 GitHub CLI est un outil en ligne de commande permettant d'intéragir avec GitHub directement depuis le terminal.
 ```sh
 (type -p wget >/dev/null || (sudo apt update && sudo apt-get install wget -y)) \
