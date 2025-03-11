@@ -1,4 +1,4 @@
-# Installation des outils
+# Installation de la stack
 
 Pour fonctionner sous Windows, l'environnement de développement a besoin d'une distribution Linux installée dans un sous-système.
 
