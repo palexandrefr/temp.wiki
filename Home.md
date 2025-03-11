@@ -61,7 +61,7 @@ Source : [Installer Composer sur Ubuntu 22.04](https://www.ionos.fr/digitalguide
 Composer est un gestionnaire de dépendances pour PHP, un outil qui automatise l'installation, la mise à jour et la gestion des bibliothèques et modules nécessaires à un projet.
 
 ```sh
-sudo apt install curl php-curl php-mbstring git unzip php-gd php-json php-xml
+sudo apt install curl php-curl php-mbstring git unzip php-gd php-xml
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 ```
 
