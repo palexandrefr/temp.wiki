@@ -307,7 +307,7 @@ vip --slug=be-api-omnes-education dev-env import sql bdd.sql
 ```
 
 
-## Vérification
+# Vérification
 
 Afficher les infos de l'environnement de dev
 ```sh
