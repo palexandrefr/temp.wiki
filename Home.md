@@ -1,5 +1,4 @@
-# Environnement de développement OMNES x BeAPI
-Installation sous Windows 11 avec WSL2 (Ubuntu 24.04)
+# Installation des outils
 
 Pour fonctionner sous Windows, l'environnement de développement a besoin d'une distribution Linux installée dans un sous-système.
 
@@ -115,3 +114,5 @@ Description
 ```sh
 sudo apt install gulp
 ```
+
+# Configuration de la stack
