@@ -188,5 +188,17 @@ Avec les réponses suivantes :
 ✔ Enable Mailpit (y/N) · true
 ✔ Enable Photon (y/N) · true
 ✔ Enable Cron (y/N) · false
-
 ```
+
+Ajouter les plugins
+```sh
+vip dev-env update --slug=be-api-omnes-education --mu-plugins=/home/nomdutilisateur/be-api-omnes-education/client-mu-plugins
+```
+
+Lancer le projet
+```sh
+vip dev-env start --slug=be-api-omnes-education
+```
+
+⚠️ Les URLs affichées en http et non https peuvent renvoyer une erreur en fonction du navigateur. Privilégier les URLs en https.
+
