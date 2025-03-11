@@ -306,4 +306,12 @@ vip import validate-sql bdd.sql
 vip --slug=be-api-omnes-education dev-env import sql bdd.sql
 ```
 
-Vérifier que les différents sites s'affichent bien 
+
+## Vérification
+
+Afficher les infos de l'environnement de dev
+```sh
+vip dev-env info --slug=be-api-omnes-education
+```
+
+Vérifier le fonctionnement des différents sites, ainsi que l'affichage correct des CSS et images.
