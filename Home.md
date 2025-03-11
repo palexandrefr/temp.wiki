@@ -53,7 +53,7 @@ Source : [Installer Composer sur Ubuntu 22.04](https://www.ionos.fr/digitalguide
 PHP est un langage de programmation côté serveur principalement utilisé pour le développement web et la création de sites dynamiques. Il est ici nécessaire à l'installation de Composer.
 ```sh
 sudo apt-get install -y php libapache2-mod-php
-sudo apt-get install -y php-curl php-gd php-json php-mbstring php-xml
+sudo apt install curl php-mbstring git unzip
 ```
 
 ## Composer
