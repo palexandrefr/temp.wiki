@@ -39,6 +39,7 @@ Volta est un gestionnaire d'environnement JavaScript pour Node.js. Il permet de 
 ```sh
 curl https://get.volta.sh | bash
 ```
+Quitter la console puis revenir dans WSL.
 
 ## Node.js (avec Volta)
 Node.js est un environnement d'exécution JavaScript côté serveur. Il est préférable de l'installer via Volta pour lui permettre de gérer les changements de version.
