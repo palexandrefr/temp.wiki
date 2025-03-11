@@ -155,12 +155,12 @@ gh repo clone wpcomvip/be-api-omnes-education
 ```
 
 ## Installer les dépendances
-* Dans /be-api-omnes-education
+* Dans `/be-api-omnes-education`
 ```sh
 yarn install
 composer install
 ```
-* Dans /be-api-omnes-education/themes/omnes-generic
+* Dans `/be-api-omnes-education/themes/omnes-generic`
 ```sh
 yarn install
 yarn add react react-dom
