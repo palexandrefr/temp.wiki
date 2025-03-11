@@ -243,10 +243,12 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 ## Installation de la base de données
 
-Il faut commencer par
-* Supprimer la base de données WordPress existant, en se rendant à l'adresse donnée sur la ligne PHPMYADMIN URLS, cliquer sur Base de données, cocher 
-* Créer une nouvelle base de données vide intitulée `wordpress`
+**Supprimer la base de données existante**
+En se rendant à l'adresse donnée sur la ligne PHPMYADMIN URLS, cliquer sur Base de données, cocher les lignes `wordpress` et `wordpress_test` puis supprimer
 
-Télécharger la base de données sql serveur, et 
+**Créer une nouvelle base de données vide**
+Cliquer sur Base de données, l'intituler `wordpress`, laisser le réglage `utf8mb4_0900_ai_ci` puis Créer.
+
+**Télécharger la base de données sql**
 
 
