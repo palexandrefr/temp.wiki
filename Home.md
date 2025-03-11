@@ -195,10 +195,58 @@ Ajouter les plugins
 vip dev-env update --slug=be-api-omnes-education --mu-plugins=/home/nomdutilisateur/be-api-omnes-education/client-mu-plugins
 ```
 
+Lier aux media distants
+```sh
+vip dev-env update --slug=be-api-omnes-education --media-redirect-domain=omneseducation.net
+```
+
 Lancer le projet
 ```sh
 vip dev-env start --slug=be-api-omnes-education
 ```
 
+Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
+```sh
+ SLUG              be-api-omnes-education
+
+ LOCATION          /home/nomdutilisateur/.local/share/vip/dev-environment/be-api-omnes-education
+
+ SERVICES          nginx, php, database, memcached, phpmyadmin, wordpress, vip-mu-plugins, mailpit, photon
+
+ NGINX URLS        http://be-api-omnes-education.vipdev.lndo.site:8000/
+
+                   https://be-api-omnes-education.vipdev.lndo.site/
+
+                   http://*.be-api-omnes-education.vipdev.lndo.site:8000/
+
+                   https://*.be-api-omnes-education.vipdev.lndo.site/
+
+ PHPMYADMIN URLS   http://localhost:32772
+
+                   http://be-api-omnes-education-pma.vipdev.lndo.site:8000/
+
+ MAILPIT URLS      http://be-api-omnes-education-mailpit.vipdev.lndo.site:8000/
+
+ DATABASE          127.0.0.1:32769
+
+ STATUS            UP
+
+ LOGIN URL         http://be-api-omnes-education.vipdev.lndo.site:8000/wp-admin/?vip-dev-autologin=f7009710-d0a6-445c-9c89-aad68b2b731d
+ DEFAULT USERNAME  vipgo
+
+ DEFAULT PASSWORD  password
+
+ DOCUMENTATION     https://docs.wpvip.com/vip-local-development-environment/
+```
+
 ⚠️ Les URLs affichées en http et non https peuvent renvoyer une erreur en fonction du navigateur. Privilégier les URLs en https.
+
+## Installation de la base de données
+
+Il faut commencer par
+* Supprimer la base de données WordPress existant, en se rendant à l'adresse donnée sur la ligne PHPMYADMIN URLS, cliquer sur Base de données, cocher 
+* Créer une nouvelle base de données vide intitulée `wordpress`
+
+Télécharger la base de données sql serveur, et 
+
 
