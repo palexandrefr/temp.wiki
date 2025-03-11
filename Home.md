@@ -32,7 +32,7 @@ Lancer WSL
 wsl
 ```
 
-Une fois à l'intérieur du subsystème, on va installer les différents outils nécessaires à l'environnement de développment.
+Une fois à l'intérieur du sub-system, on va installer les différents outils nécessaires à l'environnement de développment.
 
 ## Volta
 Source : [Install Volta](https://docs.volta.sh/guide/getting-started)
@@ -49,6 +49,7 @@ volta install node
 
 ## PHP
 Source : [Installer Composer sur Ubuntu 22.04](https://www.ionos.fr/digitalguide/serveur/configuration/installation-de-php-composer-sur-ubuntu-2204/)
+
 PHP est un langage de programmation côté serveur principalement utilisé pour le développement web et la création de sites dynamiques. Il est ici nécessaire à l'installation de Composer.
 ```sh
 Codesudo apt-get install -y php libapache2-mod-php
@@ -57,27 +58,50 @@ sudo apt-get install -y php-curl php-gd php-json php-mbstring php-xml
 
 ## Composer
 Source : [Installer Composer sur Ubuntu 22.04](https://www.ionos.fr/digitalguide/serveur/configuration/installation-de-php-composer-sur-ubuntu-2204/)
+
 Composer est un gestionnaire de dépendances pour PHP, un outil qui automatise l'installation, la mise à jour et la gestion des bibliothèques et modules nécessaires à un projet.
+
 ```sh
 sudo apt install curl php-mbstring git unzip
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 ```
 
-## VIP-CLI
-Source : [Install VIP-CLI](https://docs.wpvip.com/vip-cli/installing-vip-cli/)
-Description
-```sh
-Code
-```
+Pour fonctionner, VIP-CLI a besoin de composants de Docker : Docker Engine et Docker Compose. Comme il n'est pas nécessaire d'installer Docker Desktop, il est possible d'installer uniquement ces 2 composants.
 
 ## Docker Engine
-Description
+Source : (Install Docker Engine on Ubuntu)[https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository]
+
+Ajouter le repository de Docker
 ```sh
-Code
+# Add Docker's official GPG key:
+sudo apt-get update
+sudo apt-get install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# Add the repository to Apt sources:
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+```
+Installer les packages de Docker
+```sh
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
 ## Docker Compose
-Description
+```sh
+Code
+```
+
+## VIP-CLI
+Source : [Install VIP-CLI](https://docs.wpvip.com/vip-cli/installing-vip-cli/)
+
+VIP-CLI est un outil en ligne de commande pour WordPress VIP, utilisé pour gérer des sites sur cette plateforme.
+
 ```sh
 Code
 ```
