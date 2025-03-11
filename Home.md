@@ -48,12 +48,11 @@ volta install node
 ```
 
 ## PHP
-Source : [Installer Composer sur Ubuntu 22.04](https://www.ionos.fr/digitalguide/serveur/configuration/installation-de-php-composer-sur-ubuntu-2204/)
+Source : [How to install and configure PHP](https://documentation.ubuntu.com/server/how-to/web-services/install-php/index.html)
 
 PHP est un langage de programmation côté serveur principalement utilisé pour le développement web et la création de sites dynamiques. Il est ici nécessaire à l'installation de Composer.
 ```sh
 sudo apt install php libapache2-mod-php
-sudo apt install curl php-mbstring git unzip
 ```
 
 ## Composer
