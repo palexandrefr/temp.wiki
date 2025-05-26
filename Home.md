@@ -26,7 +26,8 @@ Installer la distribution de son choix (par ex : Ubuntu 24.04) :
 wsl --install -d Ubuntu-24.04
 ```
 
-Optionnel : Rajouter `--name nom` pour personnaliser le nom de l'installation
+> [!NOTE]
+> Rajouter `--name nom` pour personnaliser le nom de l'installation
 
 Lancer WSL 
 ```sh
