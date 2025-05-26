@@ -6,7 +6,7 @@ Pour fonctionner sous Windows, l'environnement de développement a besoin d'une 
 
 Source : [Installer la commande WSL](https://learn.microsoft.com/fr-fr/windows/wsl/install#install-wsl-command)
 
-Windows Subsystem for Linux (WSL) est une couche de compatibilité permettant d'exécuter un noyau Linux sous Windows. Il est possible d'installer WSL depuis le Microsoft Store ou en ligne de commande :
+<br/>Windows Subsystem for Linux (WSL) est une couche de compatibilité permettant d'exécuter un noyau Linux sous Windows. Il est possible d'installer WSL depuis le Microsoft Store ou en ligne de commande :
 ```sh
 wsl --install
 ```
