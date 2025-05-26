@@ -330,4 +330,13 @@ Vérifier le fonctionnement des différents sites, ainsi que l'affichage correct
 Source : [autojump - a faster way to navigate your filesystem](https://github.com/wting/autojump/tree/master)
 
 
+## Aliases
 
+Pour créer des commandes personnalisées, il faut créer un fichier `.bash_aliases` à la racine de `~`. Dans cet exemple, on va créer le fichier `.bash_aliases` puis ajouter une commande `vip start` pour lancer l'environnement de dev VIP avec `vip dev-env start --slug=be-api-omnes-education`.
+
+```sh
+cd ~ && touch .bash_aliases
+echo 'alias vipstart="vip dev-env start --slug=be-api-omnes-education"' >> .bash_aliases
+```
+
+Par la suite, il est possible d'éditer les alias via `sudo nano ~/.bash_aliases`.
