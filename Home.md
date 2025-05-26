@@ -259,6 +259,10 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 ⚠️ Les URLs affichées en http et non https peuvent renvoyer une erreur en fonction du navigateur. Privilégier les URLs en https.
 
+## Résoudre l'erreur liée à Sunrise
+
+Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
+
 ## Installation de la base de données
 
 **Supprimer la base de données existante**
