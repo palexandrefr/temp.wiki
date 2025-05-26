@@ -27,8 +27,7 @@ wsl --install -d Ubuntu-24.04
 ```
 
 > [!NOTE]
-> Rajouter `--name nom` pour personnaliser le nom de l'installation
-
+> Rajouter `--name nom` pour personnaliser le nom de l'installation  
 
 Lancer WSL 
 ```sh
