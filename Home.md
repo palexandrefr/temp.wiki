@@ -15,7 +15,7 @@ wsl --install
 
 Source : [Modifier la distribution Linux par défaut installée](https://learn.microsoft.com/fr-fr/windows/wsl/install#change-the-default-linux-distribution-installed)
 
-Lister les distributions disponibles à l'installation :
+<br/>Lister les distributions disponibles à l'installation :
 
 ```sh
 wsl --list --online
@@ -33,6 +33,9 @@ wsl --install -d Ubuntu-24.04
 ```sh
 wsl
 ```
+
+> [!NOTE]
+> Pour lancer une distribution spécifique `wsl -d nomdistribution`
 
 Une fois à l'intérieur du sub-system, on va installer les différents outils nécessaires à l'environnement de développment.
 
