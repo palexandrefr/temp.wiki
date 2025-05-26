@@ -321,3 +321,12 @@ vip dev-env info --slug=be-api-omnes-education
 ```
 
 Vérifier le fonctionnement des différents sites, ainsi que l'affichage correct des CSS et images.
+
+# Autres réglages (facultatif)
+
+## autojump
+
+Source : [autojump - a faster way to navigate your filesystem](https://github.com/wting/autojump/tree/master)
+
+
+
