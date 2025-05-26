@@ -35,8 +35,8 @@ wsl
 ```
 
 > [!NOTE]
-> Pour lancer une distribution spécifique `wsl -d nomdistribution`/
-Mettre la distribution à jour avec `sudo apt update` suivi de `sudo apt upgrade`
+> Pour lancer une distribution spécifique `wsl -d nomdistribution`
+<br />Mettre la distribution à jour avec `sudo apt update` suivi de `sudo apt upgrade`
 
 Une fois à l'intérieur du sub-system, on va installer les différents outils nécessaires à l'environnement de développment.
 
