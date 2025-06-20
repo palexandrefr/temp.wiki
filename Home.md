@@ -263,6 +263,22 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
 
+## Fix spécifique à l'utilisation de WSL2
+
+Editer `~/be-api-omnes-education/vip-config/vip-config.php` et rajouter en haut du fichier : 
+
+```sh
+if ( ! function_exists( 'vip_get_env_var' ) ) {
+    function vip_get_env_var( $name, $default = null ) {
+        return $default;
+    }
+}
+
+if ( ! defined( 'SUNRISE' ) ) {
+    define( 'SUNRISE', true );
+}
+```
+
 ## Installation de la base de données
 
 **Supprimer la base de données existante**
