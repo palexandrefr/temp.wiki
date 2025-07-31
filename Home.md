@@ -286,7 +286,7 @@ if ( ! defined( 'SUNRISE' ) ) {
 
 Une erreur liée aux Must Use plugins provoque une erreur 500 liée à l'autoload. Pour réparer ce bug, créer dans `~/be-api-omnes-education/client-mu-plugins` un fichier nommé `load-composer-autoload.php` comprenant le contenu suivant : 
 
-```sh
+```php
 <?php
 /**
  * Load Composer autoloader early for all plugins.
