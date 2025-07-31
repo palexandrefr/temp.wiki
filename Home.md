@@ -263,7 +263,7 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
 
-⚠️ `define( 'SUNRISE', true );` est normalement déjà écrit en l40, ne pas le remettre une deuxième fois 
+⚠️ Contrairement à ce qui est écrit dans la doc BeAPI, dans le fichier `~/be-api-omnes-education/config/wp-config.php`, `define( 'SUNRISE', true );` est normalement déjà écrit en L40, il faut le commenter (sinon erreur de SUNRISE defini trop de fois)
 
 ## Fix spécifique à l'utilisation de WSL2
 
