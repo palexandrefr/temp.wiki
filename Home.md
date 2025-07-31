@@ -263,6 +263,8 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
 
+⚠️ `define( 'SUNRISE', true );` est normalement déjà écrit en l40, ne pas le remettre une deuxième fois 
+
 ## Fix spécifique à l'utilisation de WSL2
 
 Editer `~/be-api-omnes-education/vip-config/vip-config.php` et rajouter en haut du fichier : 
