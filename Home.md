@@ -259,13 +259,14 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 ⚠️ Les URLs affichées en http et non https peuvent renvoyer une erreur en fonction du navigateur. Privilégier les URLs en https.
 
-## Résoudre l'erreur liée à Sunrise
+## Résoudre les erreurs
+### Résoudre l'erreur liée à Sunrise
 
 Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
 
 ⚠️ Contrairement à ce qui est écrit dans la doc BeAPI, dans le fichier `~/be-api-omnes-education/config/wp-config.php`, `define( 'SUNRISE', true );` est normalement déjà écrit en L40, il faut le commenter (sinon erreur de SUNRISE defini trop de fois)
 
-## Fix spécifique à l'utilisation de WSL2
+### Résoudre l'erreur liée à l'utilisation de WSL2
 
 Editer `~/be-api-omnes-education/vip-config/vip-config.php` et rajouter en haut du fichier : 
 
@@ -276,10 +277,31 @@ if ( ! function_exists( 'vip_get_env_var' ) ) {
     }
 }
 
-if ( ! defined( 'SUNRISE' ) ) {
+if ( ! defined( 'SUNRISE' ) ) { 
     define( 'SUNRISE', true );
 }
 ```
+
+### Résoudre l'erreur de source inconnue liée aux mu-plugins
+
+Une erreur liée aux Must Use plugins provoque une erreur 500 liée à l'autoload. Pour réparer ce bug, créer dans `~/be-api-omnes-education/client-mu-plugins` un fichier nommé `load-composer-autoload.php` comprenant le contenu suivant : 
+
+```sh
+<?php
+/**
+ * Load Composer autoloader early for all plugins.
+ *
+ * This makes all PSR-4 namespaces in composer.json available to any plugin
+ * without needing to require the autoload file individually.
+ */
+
+$autoload = dirname( __DIR__, 1 ) . '/client-mu-plugins/vendor/autoload.php';
+
+if ( file_exists( $autoload ) ) {
+	require_once $autoload;
+}
+```
+
 
 ## Installation de la base de données
 
