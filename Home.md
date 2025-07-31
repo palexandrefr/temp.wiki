@@ -357,6 +357,7 @@ Pour créer des commandes personnalisées, il faut créer un fichier `.bash_alia
 ```sh
 cd ~ && touch .bash_aliases
 echo 'alias vipstart="vip dev-env start --slug=be-api-omnes-education"' >> .bash_aliases
+echo 'alias vipstop="vip dev-env stop --slug=be-api-omnes-education"' >> .bash_aliases
 ```
 
 Par la suite, il est possible d'éditer les alias via `sudo nano ~/.bash_aliases`.
