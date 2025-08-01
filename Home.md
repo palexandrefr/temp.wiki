@@ -285,9 +285,17 @@ if ( file_exists( ABSPATH . '/wp-content/vip-config/client-sunrise.php' ) ) {
 }
 ```
 
-Puis le placer dans `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\config`
+Puis le placer dans `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\wordpress\wp-content`
 
-⚠️ Contrairement à ce qui est écrit dans la doc BeAPI, dans le fichier `~/be-api-omnes-education/config/wp-config.php`, `define( 'SUNRISE', true );` est normalement déjà écrit en L40, il faut le commenter (sinon erreur de SUNRISE defini trop de fois)
+Dans le fichier `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\config\wp-config.php` commenter la ligne 40 qui active Sunrise
+
+```sh
+define( 'SITE_ID_CURRENT_SITE', 1 );
+define( 'BLOG_ID_CURRENT_SITE', 1 );
+//define( 'SUNRISE', true );
+```
+
+
 
 ### 2. Résoudre l'erreur liée à l'utilisation de WSL2
 
