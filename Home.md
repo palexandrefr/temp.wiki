@@ -285,9 +285,9 @@ if ( file_exists( ABSPATH . '/wp-content/vip-config/client-sunrise.php' ) ) {
 }
 ```
 
-Puis le placer dans `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\wordpress\wp-content`
+Puis le placer dans `~\.local\share\vip\dev-environment\be-api-omnes-education\wordpress\wp-content`
 
-Dans le fichier `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\config\wp-config.php` commenter la ligne 40 qui active Sunrise
+Dans le fichier `~\.local\share\vip\dev-environment\be-api-omnes-education\config\wp-config.php` commenter la ligne 40 qui active Sunrise
 
 ```sh
 define( 'SITE_ID_CURRENT_SITE', 1 );
