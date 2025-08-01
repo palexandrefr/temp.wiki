@@ -101,13 +101,8 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 ## Docker Compose
 Source : [Install the Docker Compose plugin](https://docs.docker.com/compose/install/linux/#install-using-the-repository)
 
-Installer la dernière version de Docker Compose :
-```sh
-sudo apt-get update
-sudo apt-get install docker-compose-plugin
-```
+Compose a été installé à l'étape précédente, mais il faut le configurer en ajoutant son utilisateur au Docker group
 
-Puis ajouter son utilisateur au Docker group
 ```sh
 sudo usermod -aG docker $USER
 newgrp docker
