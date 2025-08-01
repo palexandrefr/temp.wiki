@@ -259,6 +259,34 @@ Si tout s'est bien passé, on obtient une liste d'URLs comme ceci :
 
 Source : [Charger le client-sunrise.php nécessaire à l'autoload (en local)](https://github.com/wpcomvip/be-api-omnes-education/wiki/03-Dev-local#charger-le-client-sunrisephp-n%C3%A9cessaire-%C3%A0-lautoload-en-local)
 
+Télécharger https://github.com/Automattic/vip-go-mu-plugins-built/blob/master/lib/sunrise/sunrise.php
+
+Remplacer 
+```sh
+/**
+ * When provided, load a client's sunrise too
+ */
+$client_sunrise = ABSPATH . '/vip-config/client-sunrise.php';
+if ( file_exists( $client_sunrise ) ) {
+	require_once $client_sunrise;
+}
+```
+
+par
+
+```sh
+/**
+ * When provided, load a client's sunrise too
+ */
+if ( file_exists( ABSPATH . '/wp-content/vip-config/client-sunrise.php' ) ) {
+	require_once( ABSPATH . '/wp-content/vip-config/client-sunrise.php' );
+} elseif ( file_exists( ABSPATH . '/vip-config/client-sunrise.php' ) ) {
+	require_once( ABSPATH . '/vip-config/client-sunrise.php' );
+}
+```
+
+Puis le placer dans `\\wsl.localhost\vip\home\{votre_user}\.local\share\vip\dev-environment\be-api-omnes-education\config`
+
 ⚠️ Contrairement à ce qui est écrit dans la doc BeAPI, dans le fichier `~/be-api-omnes-education/config/wp-config.php`, `define( 'SUNRISE', true );` est normalement déjà écrit en L40, il faut le commenter (sinon erreur de SUNRISE defini trop de fois)
 
 ### 2. Résoudre l'erreur liée à l'utilisation de WSL2
